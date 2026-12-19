@@ -89,7 +89,7 @@ export default async function NonprofitsPage() {
               >
                 <div>
                   <div className="flex flex-wrap items-center gap-2 mb-1">
-                    <Link
+                    <Link prefetch={false}
                       href={`/directory/${l.slug}`}
                       className="font-semibold text-gray-900 hover:underline"
                     >
