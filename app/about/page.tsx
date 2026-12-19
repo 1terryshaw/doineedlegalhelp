@@ -34,7 +34,7 @@ export default function AboutPage() {
           Justice Executive Office for Immigration Review (EOIR) roster of recognized
           organizations and accredited representatives, supplemented by state and county
           legal-aid society rosters and pro bono program directories. See{" "}
-          <Link href="/nonprofits" className="underline">our Nonprofits page</Link>.
+          <Link prefetch={false} href="/nonprofits" className="underline">our Nonprofits page</Link>.
         </p>
       </section>
 
@@ -81,8 +81,8 @@ export default function AboutPage() {
           .
         </p>
         <p>
-          See our <Link href="/terms" className="underline">Terms</Link> and{" "}
-          <Link href="/privacy" className="underline">Privacy Policy</Link>.
+          See our <Link prefetch={false} href="/terms" className="underline">Terms</Link> and{" "}
+          <Link prefetch={false} href="/privacy" className="underline">Privacy Policy</Link>.
         </p>
       </section>
     </div>

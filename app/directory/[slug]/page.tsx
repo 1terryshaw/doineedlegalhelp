@@ -193,7 +193,7 @@ export default async function ListingPage({ params }: Props) {
         <div className="mb-6">
           <LegalDisclaimer />
         </div>
-        <Link href="/directory" className="text-sm text-gray-500 hover:text-gray-700 mb-6 inline-block">
+        <Link prefetch={false} href="/directory" className="text-sm text-gray-500 hover:text-gray-700 mb-6 inline-block">
           &larr; Back to directory
         </Link>
 
@@ -416,7 +416,7 @@ export default async function ListingPage({ params }: Props) {
                 hasReviews={Number(listing.google_review_count) > 0}
               />
             )}
-            {HAS_LIST_YOUR_BUSINESS && <p className="mt-4 text-sm text-gray-500">Run a different lawyer{listing.city ? ` in ${listing.city}` : ""}? <Link href="/list-your-business" className="underline" style={{ color: verticalConfig.primaryColor }}>Add your business &rarr;</Link></p>}</>
+            {HAS_LIST_YOUR_BUSINESS && <p className="mt-4 text-sm text-gray-500">Run a different lawyer{listing.city ? ` in ${listing.city}` : ""}? <Link prefetch={false} href="/list-your-business" className="underline" style={{ color: verticalConfig.primaryColor }}>Add your business &rarr;</Link></p>}</>
             <PublicGbpClaimSidecar
               listingSlug={listing.slug}
               listingName={listing.name}

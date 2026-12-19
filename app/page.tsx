@@ -113,7 +113,7 @@ export default async function HomePage() {
           <h2 className="text-2xl font-bold mb-8 text-center">Browse by Practice Area</h2>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
             {LISTING_TYPES.map((type) => (
-              <Link
+              <Link prefetch={false}
                 key={type.slug}
                 href="/directory"
                 className="flex flex-col items-center p-5 bg-white border rounded-lg card-lift text-center"
